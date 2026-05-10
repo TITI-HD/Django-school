@@ -1,0 +1,28 @@
+e_civil_project/
+├── manage.py
+├── e_civil_project/
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── apps/
+│   ├── __init__.py
+│   ├── accounts/
+│   │   ├── __init__.py
+│   │   ├── models.py
+│   │   ├── views.py
+│   │   └── urls.py
+│   └── core/
+│       ├── __init__.py
+│       ├── models.py
+│       ├── views.py
+│       └── urls.py
+├── templates/
+│   ├── base.html
+│   ├── accounts/
+│   │   └── login.html
+│   └── core/
+│       ├── dashboard.html
+│       ├── dossier_form.html
+│       └── dossier_detail.html
+└── requirements.txt
